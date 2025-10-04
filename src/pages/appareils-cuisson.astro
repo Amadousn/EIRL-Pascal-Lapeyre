@@ -1,0 +1,107 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Réparateur Four & Appareils de Cuisson - Lapeyre Pascal | Pessac">
+  <Header />
+
+  <section class="pt-32 pb-16 bg-gradient-to-br from-blue-50 to-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+          Réparateur Four & Cuisson
+        </h1>
+        <p class="text-xl text-gray-600">
+          Dépannage de fours, plaques et hottes à Pessac
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Spécialiste Appareils de Cuisson</h2>
+            <div class="space-y-4 text-gray-600">
+              <p>
+                Faites appel à notre entreprise pour le dépannage de vos appareils de cuisson à Pessac et ses environs.
+              </p>
+              <p>
+                Diagnostic à domicile, réparation rapide et devis gratuit pour tous vos équipements de cuisine.
+              </p>
+            </div>
+          </div>
+          <div>
+            <img src="/images/AdobeStock_314314039-1920w.jpeg" alt="Réparation four" class="rounded-lg shadow-lg" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white border border-gray-200 p-8 rounded-xl hover:shadow-lg transition">
+            <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Fours</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li>• Fours électriques</li>
+              <li>• Fours à gaz</li>
+              <li>• Fours encastrables</li>
+              <li>• Fours micro-ondes</li>
+            </ul>
+          </div>
+
+          <div class="bg-white border border-gray-200 p-8 rounded-xl hover:shadow-lg transition">
+            <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Plaques de Cuisson</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li>• Plaques électriques</li>
+              <li>• Plaques à induction</li>
+              <li>• Plaques vitrocéramiques</li>
+              <li>• Plaques gaz</li>
+            </ul>
+          </div>
+
+          <div class="bg-white border border-gray-200 p-8 rounded-xl hover:shadow-lg transition">
+            <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Hottes</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li>• Hottes aspirantes</li>
+              <li>• Hottes à recyclage</li>
+              <li>• Hottes encastrables</li>
+              <li>• Hottes décoratives</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-blue-600">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-white mb-6">
+          Intervention Rapide - 30 km autour de Pessac
+        </h2>
+        <a href="/contact" class="inline-flex items-center gap-2 bg-white text-blue-600 px-8 py-4 rounded-lg hover:bg-gray-100 transition font-semibold text-lg">
+          Demander un Devis Gratuit
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
